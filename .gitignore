@@ -1,0 +1,21 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+
+
+# Fichiers générés localement
+**/target/
+**/node_modules/
+**/dist/
+**/.angular/
+**/.idea/
+**/.env
+**/.env.*
+**/generated/
+**/__pycache__/
+**/.venv/
+*.log
+benchmark-results.csv
